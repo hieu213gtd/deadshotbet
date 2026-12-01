@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ván Cược Định Mệnh",
+  "description": "Trò chơi đấu trí chiến thuật và nhân phẩm 1vs1 lấy cảm hứng từ Buckshot Roulette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
